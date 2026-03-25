@@ -1,0 +1,26 @@
+services:
+  mongodb:
+    build:
+      context: ./ex1
+      dockerfile: Dockerfile.mongo
+    container_name: mongodb_repairs
+    networks:
+      - repairs-network
+
+  api:
+    build:
+      context: ./ex1
+      dockerfile: Dockerfile # O teu servidor de API minimalista
+    container_name: api_dados
+    ports:
+      - "16025:16025"
+    environment:
+      - MONGO_URL=mongodb://mongodb:27017/autoRepairs
+    depends_on:
+      - mongodb
+    networks:
+      - repairs-network
+
+networks:
+  repairs-network:
+    driver: bridge

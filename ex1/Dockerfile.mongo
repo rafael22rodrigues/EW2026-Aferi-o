@@ -1,0 +1,4 @@
+FROM mongo:latest
+# Copia os ficheiros para dentro da imagem durante o build
+
+COPY reparacoes.json /docker-entrypoint-initdb.d/

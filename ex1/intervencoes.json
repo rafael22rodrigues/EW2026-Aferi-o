@@ -1,0 +1,152 @@
+[
+  {
+    "codigo": "R024",
+    "nome": "Serviço de transmissão",
+    "descricao": "Substituição do fluido da transmissão, ajuste ou reparação de componentes da transmissão.",
+    "_id": "R024"
+  },
+  {
+    "codigo": "R008",
+    "nome": "Substituição de pastilhas de freio",
+    "descricao": "Troca das pastilhas de freio desgastadas por novas.",
+    "_id": "R008"
+  },
+  {
+    "codigo": "R010",
+    "nome": "Ajuste do sistema de freios",
+    "descricao": "Ajuste dos componentes do sistema de freios para garantir um funcionamento adequado.",
+    "_id": "R010"
+  },
+  {
+    "codigo": "R011",
+    "nome": "Substituição de bateria",
+    "descricao": "Instalação de uma nova bateria quando a antiga não está mais funcionando corretamente.",
+    "_id": "R011"
+  },
+  {
+    "codigo": "R014",
+    "nome": "Substituição de braços de suspensão",
+    "descricao": "Troca dos braços de suspensão danificados para garantir a estabilidade e segurança do veículo.",
+    "_id": "R014"
+  },
+  {
+    "codigo": "R001",
+    "nome": "Troca de óleo",
+    "descricao": "Substituição do óleo do motor e do filtro de óleo.",
+    "_id": "R001"
+  },
+  {
+    "codigo": "R002",
+    "nome": "Troca de filtro de ar",
+    "descricao": "Substituição do filtro de ar do motor.",
+    "_id": "R002"
+  },
+  {
+    "codigo": "R019",
+    "nome": "Substituição do silenciador",
+    "descricao": "Troca do silenciador do sistema de escape quando está danificado ou corroído.",
+    "_id": "R019"
+  },
+  {
+    "codigo": "R016",
+    "nome": "Troca de correia de acessórios",
+    "descricao": "Substituição da correia de acessórios (alternador, bomba de direção hidráulica, etc.) conforme o intervalo recomendado pelo fabricante.",
+    "_id": "R016"
+  },
+  {
+    "codigo": "R017",
+    "nome": "Troca de correia de distribuição",
+    "descricao": "Substituição da correia de distribuição conforme o intervalo recomendado pelo fabricante.",
+    "_id": "R017"
+  },
+  {
+    "codigo": "R018",
+    "nome": "Substituição do catalisador",
+    "descricao": "Troca do catalisador quando está danificado ou não está mais funcionando corretamente.",
+    "_id": "R018"
+  },
+  {
+    "codigo": "R004",
+    "nome": "Troca de filtro de habitáculo",
+    "descricao": "Substituição do filtro de ar condicionado ou filtro de habitáculo.",
+    "_id": "R004"
+  },
+  {
+    "codigo": "R020",
+    "nome": "Reparação de vazamento no sistema de escape",
+    "descricao": "Reparo de vazamentos em tubos ou conexões do sistema de escape.",
+    "_id": "R020"
+  },
+  {
+    "codigo": "R007",
+    "nome": "Balanceamento de rodas",
+    "descricao": "Equilíbrio das rodas para evitar vibrações e garantir um rodar suave.",
+    "_id": "R007"
+  },
+  {
+    "codigo": "R015",
+    "nome": "Troca de correia dentada",
+    "descricao": "Substituição da correia dentada do motor conforme o intervalo recomendado pelo fabricante.",
+    "_id": "R015"
+  },
+  {
+    "codigo": "R023",
+    "nome": "Substituição de componentes do sistema de ar condicionado",
+    "descricao": "Troca de peças defeituosas ou danificadas do sistema de ar condicionado.",
+    "_id": "R023"
+  },
+  {
+    "codigo": "R009",
+    "nome": "Substituição de discos de freio",
+    "descricao": "Troca dos discos de freio desgastados ou danificados.",
+    "_id": "R009"
+  },
+  {
+    "codigo": "R025",
+    "nome": "Reparação elétrica",
+    "descricao": "Resolução de problemas relacionados ao sistema elétrico do veículo, como falhas no sistema de ignição, luzes ou sistemas eletrónicos.",
+    "_id": "R025"
+  },
+  {
+    "codigo": "R005",
+    "nome": "Troca de pneus",
+    "descricao": "Substituição de pneus desgastados ou danificados.",
+    "_id": "R005"
+  },
+  {
+    "codigo": "R012",
+    "nome": "Substituição de amortecedores",
+    "descricao": "Troca dos amortecedores desgastados para manter o conforto e a estabilidade do veículo.",
+    "_id": "R012"
+  },
+  {
+    "codigo": "R021",
+    "nome": "Diagnóstico eletrónico",
+    "descricao": "Utilização de ferramentas de diagnóstico para identificar problemas eletrónicos e falhas nos sistemas do veículo.",
+    "_id": "R021"
+  },
+  {
+    "codigo": "R003",
+    "nome": "Troca de filtro de combustível",
+    "descricao": "Substituição do filtro de combustível do motor.",
+    "_id": "R003"
+  },
+  {
+    "codigo": "R013",
+    "nome": "Substituição de molas",
+    "descricao": "Troca das molas da suspensão quando estão danificadas ou enfraquecidas.",
+    "_id": "R013"
+  },
+  {
+    "codigo": "R022",
+    "nome": "Recarga de gás do sistema de ar condicionado",
+    "descricao": "Recarga do gás de refrigeração do sistema de ar condicionado para manter um desempenho adequado.",
+    "_id": "R022"
+  },
+  {
+    "codigo": "R006",
+    "nome": "Alinhamento de rodas",
+    "descricao": "Ajuste da geometria das rodas para garantir um desgaste uniforme dos pneus e um manuseio adequado.",
+    "_id": "R006"
+  }
+]

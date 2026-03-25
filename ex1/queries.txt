@@ -1,0 +1,115 @@
+
+
+--------------Query 1--------------
+db.repairs.aggregate([
+  {
+    $match: {
+      "viatura.marca": { $regex: "renault", $options: "i" }
+    }
+  },
+  {
+    $group: {
+      _id: "$viatura.matricula"
+    }
+  },
+  {
+    $count: "total_automoveis_reparados"
+  }
+])
+
+R: [ { total_automoveis_reparados: 4985 } ]
+
+
+
+---------------Query 2----------------
+db.repairs.find({"viatura.marca": "Cadillac"}).count()
+R: 91
+
+
+-------------Query 3-------------------
+db.repairs.aggregate([
+  {
+    $group: {
+      _id: "$viatura.marca"
+    }
+  },
+  {
+    $sort: { _id: 1 }
+  }
+])
+R: [
+     { _id: 'Alfa Romeo' }, { _id: 'Aston Martin' },
+     { _id: 'Audi' },       { _id: 'BMW' },
+     { _id: 'Bentley' },    { _id: 'Cadillac' },
+     { _id: 'Chery' },      { _id: 'Chevrolet' },
+     { _id: 'Chrysler' },   { _id: 'Citroen' },
+     { _id: 'DFM' },        { _id: 'Dacia' },
+     { _id: 'Daewoo' },     { _id: 'Daihatsu' },
+     { _id: 'Dodge' },      { _id: 'Ferrari' },
+     { _id: 'Fiat' },       { _id: 'Ford' },
+     { _id: 'Geely' },      { _id: 'Honda' }
+   ]
+---------------Query 4---------------------
+db.repairs.aggregate([
+  {
+    $unwind: "$intervencoes"
+  },
+  {
+    $group: {
+      _id: "$intervencoes.nome",
+      total: { $sum: 1 }
+    }
+  },
+  {
+    $sort: { total: -1 }
+  }
+])
+
+R: [
+     { _id: 'Troca de filtro de habitáculo', total: 1661 },
+     { _id: 'Reparação de vazamento no sistema de escape', total: 1651 },
+     { _id: 'Balanceamento de rodas', total: 1646 },
+     { _id: 'Substituição de amortecedores', total: 1645 },
+     { _id: 'Troca de filtro de ar', total: 1638 },
+     { _id: 'Substituição de pastilhas de freio', total: 1635 },
+     { _id: 'Troca de correia de acessórios', total: 1627 },
+     { _id: 'Substituição de discos de freio', total: 1620 },
+     { _id: 'Substituição do catalisador', total: 1617 },
+     { _id: 'Ajuste do sistema de freios', total: 1613 },
+     { _id: 'Troca de óleo', total: 1611 },
+     { _id: 'Substituição do silenciador', total: 1610 },
+     { _id: 'Troca de correia dentada', total: 1608 },
+     { _id: 'Diagnóstico eletrónico', total: 1597 },
+     { _id: 'Substituição de componentes do sistema de ar condicionado', total: 1596 },
+     { _id: 'Troca de filtro de combustível', total: 1595 },
+     { _id: 'Substituição de bateria', total: 1592 },
+     { _id: 'Reparação elétrica', total: 1590 },
+     { _id: 'Substituição de molas', total: 1590 },
+     { _id: 'Serviço de transmissão', total: 1573 }
+   ]
+
+-------------------Query 5-------------------------
+db.repairs.aggregate([
+  {
+    $group: {
+      _id: { $year: { $dateFromString: { dateString: "$data" } } },
+      total_clientes: { $sum: 1 }
+    }
+  },
+  {
+    $sort: { _id: 1 }
+  }
+])
+
+R:[
+    { _id: 2015, total_clientes: 626 },
+    { _id: 2016, total_clientes: 586 },
+    { _id: 2017, total_clientes: 567 },
+    { _id: 2018, total_clientes: 572 },
+    { _id: 2019, total_clientes: 600 },
+    { _id: 2020, total_clientes: 567 },
+    { _id: 2021, total_clientes: 590 },
+    { _id: 2022, total_clientes: 577 },
+    { _id: 2023, total_clientes: 315 }
+  ]
+
